@@ -1,9 +1,9 @@
 {
-	"version": "0.5.10",
-	"package": "https://raw.githubusercontent.com/Okk1n/nb-base-releases/main/releases/nb-base-0.5.10.zip",
+	"version": "0.5.11",
+	"package": "https://raw.githubusercontent.com/Okk1n/nb-base-releases/main/releases/nb-base-0.5.11.zip",
 	"requires": "6.6",
 	"requires_php": "8.3",
 	"tested": "7.1",
-	"signature": "PPDc9CzRVmxvhQBEQW33D5K/c8mEhrRooqvF1RpNeb/GmHBU0bmrd7WGX9nh42Sf0c7DGzcPsaaTjw6MGq0VAw==",
-	"date": "2026-12-02"
+	"signature": "LEak4F8C7okePiitE8zVgtb6jojEGHYZK6dRaEbcsxXTCdBPAmWAeGcBmJLoGjlUBlsTnZZKFXbauTKMBMENAQ==",
+	"date": "2026-12-03"
 }
